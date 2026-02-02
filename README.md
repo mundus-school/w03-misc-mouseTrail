@@ -8,3 +8,6 @@ Add a trail behind the cursor! Possibly the most pointless project to date, seei
 
 ## How to run:
 Download files and run index.html in browser
+
+## Preview:
+https://mundus-school.github.io/w03-misc-mouseTrail/
